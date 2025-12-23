@@ -1,0 +1,12 @@
+[
+  {
+    "id": "eb1c5db7-9473-4ee1-b83b-d3d6ffe85a4c",
+    "source_url": "/api",
+    "target_url": "http://10.64.16.240:3000/favicon-32x32.png",
+    "description": "test",
+    "enabled": true,
+    "priority": 100,
+    "created_at": 1766472234.50264,
+    "updated_at": 1766472270.108254
+  }
+]

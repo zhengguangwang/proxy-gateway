@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>新建规则</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="title">新建规则</div>
+      <a class="btn secondary" href="/">返回列表</a>
+    </div>
+    <div class="card">
+      <form method="post">
+        <div class="form-grid">
+          <div>
+            <label>来源URL</label>
+            <input type="text" name="source_url" placeholder="api.xxx.com 或 https://api.xxx.com/api">
+          </div>
+          <div>
+            <label>目标URL</label>
+            <input type="text" name="target_url" placeholder="http://192.168.1.10:8081">
+          </div>
+          <div>
+            <label>描述</label>
+            <input type="text" name="description" placeholder="转发说明">
+          </div>
+          <div>
+            <label>优先级</label>
+            <input type="number" name="priority" value="100">
+          </div>
+          <div>
+            <label>启用</label>
+            <div>
+              <input type="checkbox" name="enabled" checked> 启用该规则
+            </div>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn" type="submit">保存</button>
+          <a class="btn secondary" href="/">取消</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+:root{--bg:#f5f7fb;--card:#fff;--text:#1f2937;--muted:#6b7280;--border:#e5e7eb;--primary:#2563eb;--primary-hover:#1d4ed8;--danger:#ef4444;--danger-hover:#dc2626;--success:#16a34a;--warning:#f59e0b}
+*{box-sizing:border-box}
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:var(--bg);color:var(--text)}
+.container{max-width:1000px;margin:32px auto;padding:0 20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.05);padding:18px}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.title{font-size:20px;font-weight:600}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid transparent;background:var(--primary);color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--primary-hover)}
+.btn.secondary{background:#fff;color:var(--text);border-color:var(--border)}
+.btn.secondary:hover{border-color:#cbd5e1}
+.btn.danger{background:var(--danger)}
+.btn.danger:hover{background:var(--danger-hover)}
+.btn.small{padding:6px 10px;font-size:13px}
+table{border-collapse:separate;border-spacing:0;width:100%}
+thead th{background:#f8fafc;color:#0f172a;text-align:left;padding:12px;border-top-left-radius:10px;border-top-right-radius:10px;border-bottom:1px solid var(--border);font-size:13px}
+tbody td{padding:12px;border-bottom:1px solid var(--border);font-size:14px;vertical-align:middle}
+tbody tr:hover{background:#f9fafb}
+.actions{display:flex;gap:8px}
+.badge{display:inline-block;padding:4px 8px;border-radius:999px;font-size:12px}
+.badge.success{background:#dcfce7;color:#065f46}
+.badge.gray{background:#e5e7eb;color:#374151}
+form{margin:0}
+label{display:block;margin:12px 0 6px;font-size:13px;color:var(--muted)}
+input[type="text"],input[type="number"]{padding:10px;width:100%;border:1px solid var(--border);border-radius:10px;background:#fff}
+input[type="checkbox"]{transform:scale(1.1);margin-right:6px}
+.form-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.form-actions{display:flex;gap:10px;margin-top:12px}
